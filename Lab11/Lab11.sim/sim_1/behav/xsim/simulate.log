@@ -1,0 +1,13 @@
+Time resolution is 1 ps
+[PASS] Vector 1: t to S_CAR_GREEN
+[PASS] Vector 2: S_CAR_GREEN Idle
+[PASS] Vector 3:  to S_CAR_YELLOW
+[PASS] Vector 4:  in S_CAR_YELLOW
+[PASS] Vector 5: sition to S_WALK
+[PASS] Vector 6: : Hold in S_WALK
+[PASS] Vector 7: _FLASH_DONT_WALK
+[PASS] Vector 8: k to S_CAR_GREEN
+--------------------------------------------------
+ALL 8 TEST VECTORS PASSED SUCCESSFULLY!
+--------------------------------------------------
+$finish called at time : 86 ns : File "C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.srcs/sim_1/new/tb_crosswalk.v" Line 141

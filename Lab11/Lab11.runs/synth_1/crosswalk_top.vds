@@ -1,0 +1,259 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 09-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec  1 09:36:32 2026
+# Process ID         : 25300
+# Current directory  : C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.runs/synth_1
+# Command line       : vivado.exe -log crosswalk_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source crosswalk_top.tcl
+# Log file           : C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.runs/synth_1/crosswalk_top.vds
+# Journal file       : C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.runs/synth_1\vivado.jou
+# Running On         : PC
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 5 5500                               
+# CPU Frequency      : 3593 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 34227 MB
+# Swap memory        : 51539 MB
+# Total Virtual      : 85767 MB
+# Available Virtual  : 59276 MB
+#-----------------------------------------------------------
+source crosswalk_top.tcl -notrace
+create_project: Time (s): cpu = 00:00:11 ; elapsed = 00:00:08 . Memory (MB): peak = 584.930 ; gain = 268.160
+Command: synth_design -top crosswalk_top -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 10448
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1347.465 ; gain = 575.828
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'crosswalk_top' [C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.srcs/sources_1/new/crosswalk_top.v:3]
+INFO: [Synth 8-6157] synthesizing module 'debouncer' [C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.srcs/sources_1/new/debouncer.v:3]
+	Parameter CLK_FREQ bound to: 100000000 - type: integer 
+	Parameter DEBOUNCE_MS bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'debouncer' (0#1) [C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.srcs/sources_1/new/debouncer.v:3]
+INFO: [Synth 8-6157] synthesizing module 'timer' [C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.srcs/sources_1/new/timer.v:3]
+	Parameter CLK_FREQ bound to: 100000000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'timer' (0#1) [C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.srcs/sources_1/new/timer.v:3]
+INFO: [Synth 8-6157] synthesizing module 'crosswalk_fsm' [C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.srcs/sources_1/new/crosswalk_fsm.v:3]
+INFO: [Synth 8-226] default block is never used [C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.srcs/sources_1/new/crosswalk_fsm.v:46]
+INFO: [Synth 8-6155] done synthesizing module 'crosswalk_fsm' (0#1) [C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.srcs/sources_1/new/crosswalk_fsm.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'crosswalk_top' (0#1) [C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.srcs/sources_1/new/crosswalk_top.v:3]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1468.539 ; gain = 696.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1468.539 ; gain = 696.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1468.539 ; gain = 696.902
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1468.539 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.srcs/constrs_1/imports/Lab11Repository/Basys3Master.xdc]
+Finished Parsing XDC File [C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.srcs/constrs_1/imports/Lab11Repository/Basys3Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.srcs/constrs_1/imports/Lab11Repository/Basys3Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/crosswalk_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/crosswalk_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1468.539 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1468.539 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1468.539 ; gain = 696.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1468.539 ; gain = 696.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1468.539 ; gain = 696.902
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'crosswalk_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+             S_CAR_GREEN |                             0001 |                               00
+            S_CAR_YELLOW |                             0010 |                               01
+                  S_WALK |                             0100 |                               10
+       S_FLASH_DONT_WALK |                             1000 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'one-hot' in module 'crosswalk_fsm'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1468.539 ; gain = 696.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    4 Bit       Adders := 2     
++---Registers : 
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 7     
++---Muxes : 
+	   4 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 4     
+	   4 Input    3 Bit        Muxes := 2     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 5     
+	   4 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1543.984 ; gain = 772.348
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1686.395 ; gain = 914.758
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1717.582 ; gain = 945.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 1717.582 ; gain = 945.945
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1973.043 ; gain = 1201.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1973.043 ; gain = 1201.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1973.043 ; gain = 1201.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1973.043 ; gain = 1201.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1973.043 ; gain = 1201.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1973.043 ; gain = 1201.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    19|
+|3     |LUT1   |     4|
+|4     |LUT2   |     5|
+|5     |LUT3   |     3|
+|6     |LUT4   |    11|
+|7     |LUT5   |     6|
+|8     |LUT6   |    14|
+|9     |FDRE   |    86|
+|10    |FDSE   |     1|
+|11    |IBUF   |     3|
+|12    |OBUF   |     5|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 1973.043 ; gain = 1201.406
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:18 ; elapsed = 00:00:26 . Memory (MB): peak = 1973.043 ; gain = 1201.406
+Synthesis Optimization Complete : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 1973.043 ; gain = 1201.406
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1982.184 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 19 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1985.879 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 3cee1807
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+27 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:30 ; elapsed = 00:00:39 . Memory (MB): peak = 1985.926 ; gain = 1400.996
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1985.926 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Dawson/Desktop/School/ECE2700/Lab11/Lab11Repository/Lab11/Lab11.runs/synth_1/crosswalk_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file crosswalk_top_utilization_synth.rpt -pb crosswalk_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 09:37:25 2026...
